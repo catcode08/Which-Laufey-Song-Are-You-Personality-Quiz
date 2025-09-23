@@ -2,29 +2,57 @@
 body {
   font-family: "Benton Sans", "Helvetica Neue", helvetica, arial, sans-serif;
   margin: 2em;
+  text-align: center;
+  
 }
 
 /* STYLE TEXT */
 h1 {
-  font-style: italic;
-  color: #0d9c90;
+  color: #AEE6F2;
+  font-size: 70px;
+  font-weight: 900;
+  font-family: "Meie Script", cursive;
+  font-style: normal;
+  padding-top: 50px;
 }
 
 h2 {
   margin-top: 2em; 
+  font-family: "DM Serif Text" , serif;
+  font-style: normal;
+  font-weight: 200;
+  color: white;
+  font-size: 30px;
+
+  
+  background: #D2BF70;
+  width: 500px;
+  height: 100px;  
+  padding: 50px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center; /* centers the button horizontally */
+  align-items: center; /* centers the button vertically */
+  margin: auto;
+  
+  
 }
 
 /* STYLE FLEX CONTAINER */
 .question {
   display: flex;
-  /* uncomment the next line to center the questions and answers */
-  /* justify-content: center; */
+  justify-content: center;
   margin-top: 2em;
+  font-family: "Meie Script", cursive;
+  font-style: normal;
+  font-weight: 400;
 }
   
 /* STYLE FLEX ITEM */
 .answer-choice {
   margin: 5px;
+  background-color: #D2BF70;
+  padding: 5px;
 }
 
 /* STYLE IMAGES */
@@ -35,4 +63,52 @@ h2 {
 /* STYLE BUTTON */
 button { 
   margin-top: 5px;
+  transition-duration: 0.4s;
+  background-color: #D2BF70;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding: 10px 24px;
+  font-family: "DM Serif Text", serif;
 }
+
+button:hover {
+  background-color: #d2caad;
+}
+
+button:disabled{
+  cursor: not-allowed;
+  color: #c9bf97;
+}
+
+p {
+  color: #AEE6F2;
+  font-style: normal;
+  font-size: 30px;
+  font-family: "Meie Script" , cursive;
+  font-weight: 500;
+}
+
+#love {
+  height: 200px;
+  width: 300px;
+}
+
+
+#moon {
+  height: 200px;
+  width: 200px;
+  position: absolute;
+  top: 0;
+  left: 10%;
+  transform: translateX(-50%);
+  z-index: 0;
+  padding-top: 20px;
+}
+
+#mother {
+  max-height: 500px;
+}
+
+
+  
