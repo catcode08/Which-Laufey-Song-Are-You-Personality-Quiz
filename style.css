@@ -6,6 +6,7 @@ body {
   
 }
 
+
 /* STYLE TEXT */
 h1 {
   color: #AEE6F2;
@@ -61,8 +62,7 @@ h2 {
 }
 
 /* STYLE BUTTON */
-button { 
-  margin-top: 5px;
+button {
   transition-duration: 0.4s;
   background-color: #D2BF70;
   border: none;
@@ -73,10 +73,10 @@ button {
 }
 
 button:hover {
-  background-color: #d2caad;
+  background-color: #e5daae;
 }
 
-button:disabled{
+button:disabled {
   cursor: not-allowed;
   color: #c9bf97;
 }
@@ -92,6 +92,7 @@ p {
 #love {
   height: 200px;
   width: 300px;
+  padding-top: 200px;
 }
 
 
@@ -99,15 +100,17 @@ p {
   height: 200px;
   width: 200px;
   position: absolute;
-  top: 0;
-  left: 10%;
-  transform: translateX(-50%);
-  z-index: 0;
+  right: 0;
   padding-top: 20px;
+  padding-right: 20px;
 }
 
 #mother {
-  max-height: 500px;
+  height: 400px;
+  width: 310px;
+  position: absolute;
+  left: 0;
+  padding: 40px;
 }
 
 
