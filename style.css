@@ -22,7 +22,7 @@ h2 {
   font-family: "DM Serif Text" , serif;
   font-style: normal;
   font-weight: 200;
-  color: white;
+  color: #fafafa;
   font-size: 30px;
 
   
@@ -66,10 +66,11 @@ button {
   transition-duration: 0.4s;
   background-color: #D2BF70;
   border: none;
-  color: white;
-  font-size: 16px;
+  color: #fffdf5;
+  font-size: 20px;
   padding: 10px 24px;
   font-family: "DM Serif Text", serif;
+  padding-bottom: 5px;
 }
 
 button:hover {
@@ -110,7 +111,18 @@ p {
   width: 310px;
   position: absolute;
   left: 0;
-  padding: 40px;
+  padding: 30px;
+}
+
+.web {
+  color: grey;
+  font-size: 10px;
+  font-style: normal;
+  font-family: "DM Serif Text", serif;
+}
+
+a {
+  color: grey;
 }
 
 
