@@ -26,7 +26,7 @@ h2 {
   font-size: 30px;
 
   
-  background: #D2BF70;
+  background: red;
   width: 500px;
   height: 100px;  
   padding: 50px;
@@ -47,6 +47,7 @@ h2 {
   font-family: "Meie Script", cursive;
   font-style: normal;
   font-weight: 400;
+
 }
   
 /* STYLE FLEX ITEM */
@@ -63,6 +64,7 @@ h2 {
 
 /* STYLE BUTTON */
 button {
+  margin-top: 20em;
   transition-duration: 0.4s;
   background-color: #D2BF70;
   border: none;
@@ -71,6 +73,7 @@ button {
   padding: 10px 24px;
   font-family: "DM Serif Text", serif;
   padding-bottom: 5px;
+  
 }
 
 button:hover {
@@ -125,5 +128,3 @@ a {
   color: grey;
 }
 
-
-  
