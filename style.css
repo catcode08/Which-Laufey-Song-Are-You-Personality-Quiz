@@ -42,8 +42,9 @@ h2 {
 /* STYLE FLEX CONTAINER */
 .question {
   display: flex;
+  margin-top: 5em;
   justify-content: center;
-  margin-top: 10em;
+  margin-bottom: 10px;
   font-family: "Meie Script", cursive;
   font-style: normal;
   font-weight: 400;
@@ -64,7 +65,7 @@ h2 {
 
 /* STYLE BUTTON */
 button {
-  margin-top: 20em;
+  
   transition-duration: 0.4s;
   background-color: #D2BF70;
   border: none;
@@ -127,6 +128,6 @@ a {
   color: grey;
 }
 
-#retart {
-  
+#restart {
+  margin-top: 3em;
 }
