@@ -143,16 +143,16 @@ function  valentine () {
 
 
 function updateResult () {
-  if (fromthestartScore >= 2) {
+  if (fromthestartScore >= 4) {
     result.innerHTML = "You are 'From the Start'";
     console.log("You are 'From the Start'");
-  } else if (lovergirlScore >= 2) {
+  } else if (lovergirlScore >= 4) {
     result.innerHTML = "You are 'Lover Girl'";
     console.log("You are 'Lover Girl'");
-  } else if (iwishyouloveScore >= 2) {
+  } else if (iwishyouloveScore >= 4) {
     result.innerHTML = "You are 'I Wish You Love'";
     console.log("You are 'I Wish You Love'");
-  } else if (valentineScore >= 2) {
+  } else if (valentineScore >= 4) {
     result.innerHTML = "You are 'Valentine'";
     console.log("You are 'Valentine'");
   }
@@ -167,7 +167,7 @@ function restartquestionCount() {
   questionCount = 0;
   teaScore = 0;
   coffeeScore = 0;
- enableQuetion();
+ enableQuestions();
 }
 
 q1a1.addEventListener("click", disableQ1);
@@ -182,33 +182,33 @@ q2a4.addEventListener("click", disableQ2);
 
 q3a1.addEventListener("click", disableQ3);
 q3a2.addEventListener("click", disableQ3);
-q3a3.addEventListener("click", disableQ2);
-q3a4.addEventListener("click", disableQ2);
+q3a3.addEventListener("click", disableQ3);
+q3a4.addEventListener("click", disableQ3);
 
 q4a1.addEventListener("click", disableQ4);
 q4a2.addEventListener("click", disableQ4);
-q4a3.addEventListener("click", disableQ2);
-q4a4.addEventListener("click", disableQ2);
+q4a3.addEventListener("click", disableQ4);
+q4a4.addEventListener("click", disableQ4);
 
-q5a1.addEventListener("click", disableQ2);
-q5a2.addEventListener("click", disableQ2);
-q5a3.addEventListener("click", disableQ2);
-q5a4.addEventListener("click", disableQ2);
+q5a1.addEventListener("click", disableQ5);
+q5a2.addEventListener("click", disableQ5);
+q5a3.addEventListener("click", disableQ5);
+q5a4.addEventListener("click", disableQ5);
 
-q6a1.addEventListener("click", disableQ2);
-q6a2.addEventListener("click", disableQ2);
-q6a3.addEventListener("click", disableQ2);
-q6a4.addEventListener("click", disableQ2);
+q6a1.addEventListener("click", disableQ6);
+q6a2.addEventListener("click", disableQ6);
+q6a3.addEventListener("click", disableQ6);
+q6a4.addEventListener("click", disableQ6);
 
-q7a1.addEventListener("click", disableQ2);
-q7a2.addEventListener("click", disableQ2);
-q7a3.addEventListener("click", disableQ2);
-q7a4.addEventListener("click", disableQ2);
+q7a1.addEventListener("click", disableQ7);
+q7a2.addEventListener("click", disableQ7);
+q7a3.addEventListener("click", disableQ7);
+q7a4.addEventListener("click", disableQ7);
 
-q8a1.addEventListener("click", disableQ2);
-q8a2.addEventListener("click", disableQ2);
-q8a3.addEventListener("click", disableQ2);
-q8a4.addEventListener("click", disableQ2);
+q8a1.addEventListener("click", disableQ8);
+q8a2.addEventListener("click", disableQ8);
+q8a3.addEventListener("click", disableQ8);
+q8a4.addEventListener("click", disableQ8);
 
 
 function disableQ1() {
@@ -240,35 +240,35 @@ function disableQ4() {
 }
 
 function disableQ5() {
-  q5a1.disable = true;
-  q5a2.disable = true;
-  q5a3.disable = true;
-  q5a4.disable = true;
+  q5a1.disabled = true;
+  q5a2.disabled = true;
+  q5a3.disabled = true;
+  q5a4.disabled = true;
 }
 
 function disableQ6() {
-  q6a1.disable = true;
-  q6a2.disable = true;
-  q6a3.disable = true;
-  q6a4.disable = true;
+  q6a1.disabled = true;
+  q6a2.disabled = true;
+  q6a3.disabled = true;
+  q6a4.disabled = true;
 }
 
 function disableQ7() {
-  q7a1.disable = true;
-  q7a2.disable = true;
-  q7a3.disable = true;
-  q7a4.disable = true;
+  q7a1.disabled = true;
+  q7a2.disabled = true;
+  q7a3.disabled = true;
+  q7a4.disabled = true;
 }
 
 function disableQ8() {
-  q8a1.disable = true;
-  q8a2.disable = true;
-  q8a3.disable = true;
-  q8a4.disable = true;
+  q8a1.disabled = true;
+  q8a2.disabled = true;
+  q8a3.disabled = true;
+  q8a4.disabled = true;
 }
 
 
-function enableQuestions(){
+function enableQuestions() {
   q1a1.disabled = false; 
   q1a2.disabled = false;
   q1a3.disabled = false;
@@ -301,7 +301,6 @@ function enableQuestions(){
   q8a2.disabled = false;
   q8a3.disabled = false;
   q8a4.disabled = false;
-
 }
 
 
